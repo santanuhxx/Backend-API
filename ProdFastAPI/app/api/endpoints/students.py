@@ -1,5 +1,5 @@
-from fastapi import APIRouter, Depends, HTTPException, status   
-from app.schemas import StudentCreate, StudentUpdate, StudentResponse
+from fastapi import APIRouter, status
+from schemas.student import StudentCreate
 router = APIRouter(prefix="/students", tags=["Students"])
 
 
