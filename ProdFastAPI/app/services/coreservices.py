@@ -1,6 +1,7 @@
 from schemas.course import StudentCreate, StudentUpdate
 from services import studentservices
 from repositories.studentrepo import get_students
+from dependencies import course_dependency
 from fastapi import APIRouter, Depends, HTTPException, status
 router = APIRouter(prefix="/students", tags=["Students"])
 
